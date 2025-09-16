@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toy Collection</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="/omni-style.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
+    />
+         <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+  </head>
+  <body>
+       <!-- navbar open -->
+    <header>
+      <div class="logo">
+        <img src="/image/omni logo.png" alt=""><a href="">Omnitrix</a>
+      </div>
+      <div class="dropdown" style="float: right">
+        <button class="dropbtn"><i class='bx bxs-food-menu'></i></button>
+        <div class="dropdown-content">
+          <a  class="list " href="/omnitrix_sample.html"><i class='bx bxs-home'></i>Home</a>
+          <a  class="list at" href="/collection.html"><i class='bx bx-cool'></i>Collection</a>
+          <a  class="list" href="/movie.html"><i class='bx bxs-camera-movie'></i>Cartoon</a>
+          <a  class="list" href="/library.html"><i class='bx bxs-book-reader'></i>Library</a>
+          <a  class="list" href="/School.html"><i class='bx bxs-school'></i>School</a>
+          <a href="/sign-in.html" id="sign-ntb"><i class='bx bxs-cake'></i>Sign in</a>
+        </div>
+      </div>
+      <ul class="navli">
+        <li class="list " ><a href="/omnitrix_sample.html"><i class='bx bxs-home'></i>Home</a></li>
+        <li class="list act" ><a href="/collection.html"><i class='bx bx-cool'></i>Collection</a></li>
+        <li class="list" ><a href="/movie.html"><i class='bx bxs-camera-movie'></i>Cartoon</a></li>
+        <li class="list" ><a href="/library.html"><i class='bx bxs-book-reader'></i>Library</a></li>
+        <li class="list" ><a href="/School.html"><i class='bx bxs-school'></i>School</a></li>
+      </ul>
+      <a href="/sign-in.html" class="btn" id="sign-btn"><i class='bx bxs-cake'></i>Sign in</a>
+      <div class="PROFILE" id="pf-circle"><i class='bx bx-user-circle'></i></div>
+    </header>
+    <!-- nabbar close -->
+    <div class="BoDy">
+    <div class="toy-collect">
+        <div class="toy-head">
+            <h1>Toy Collection</h1>
+         
+        </div>
+        <section id="collection">
+            <h2 class="our-toys" >Our Toys</h2>
+            <div class="gRID">
+                <article class="card">
+                    <img src="../Images/stuffed-bear.jpg" alt="Brown stuffed bear with a red bow" class="toy-img" width="100%">
+                    <div class="toy-title"><i class="fa-solid fa-paw"></i>Cuddly Bear</div>
+                    <div class="toy-age">Age:3-6 years.Soft toy</div>
+                    <div class="dETAIL">A soft stuffed bear that is perfect for hugs.Good for pretend play and learning fellings.</div>
+                    <div class="more">
+                        <button class="Tnb" aria-expanded="false" onclick="toggleId('play1',this)">How to play</button>
+                        <div id="play1" class="HIDE">
+                            <ul class="play-list">
+                                <li>Play 'bear's tea party'_use a small cup and pretend to sip tea together.</li>
+                                <li>Practice naming feelings:"Bear is happy/sleepy/angry" and talk about why.</li>
+                                <li>Use the bear for gentle storytime_read a short story while holding the bear.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="../Images/wooden-blocks.jpg" alt="Colourful wooden blocks stacked" class="toy-img" width="100%">
+                    <div class="toy-title"><i class="fa-solid fa-cubes"></i>Stacking Blocks</div>
+                    <div class="toy-age">Age:2-6 years.Building toy</div>
+                    <div class="dETAIL">Bright wooden blocks to build towers,houses,and patterns.Helps with fine motor and counting.</div>
+                    <div class="more">
+                        <button class="Tnb" aria-expanded="false" onclick="toggleId('play2',this)">How to play</button>
+                        <div id="play2" class="HIDE">
+                            <ol class="play-list">
+                                <li>Count blocks as you stack them(1,2,3,....).</li>
+                                <li>Build a small house_ask the child where the door and windows should go.</li>
+                                <li>Sort by color:make piles of red,blue,yellow blocks.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="../Images/puzzle-animals.jpg" alt="Wooden animal puzzle pieces on a board" class="toy-img">
+                    <div class="toy-title"><i class="fa-solid fa-puzzle-piece"></i>Animal Puzzle</div>
+                    <div class="toy-age">Age:3-6 years.Puzzle</div>
+                    <div class="dETAIL">A simple 6-piece animal puzzle.Great for matching shapes,animals,and sharing time together.</div>
+                    <div class="more">
+                        <button class="Tnb" aria-expanded="false" onclick="toggleId('play3',this)">How to play</button>
+                        <div id="play3" class="HIDE">
+                            <ul class="play-list">
+                                <li>Show the child how to match a piece to its hole and say the animal name.</li>
+                                <li>Turn it into a memory game:hide one piece and ask which is missing.</li>
+                                <li>Make animal sounds together(e.g.,"What sound does the cow make?").</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="../Images/mini-kitchen.jpg" alt="Small toy kitchen set with toy food" class="toy-img">
+                    <div class="toy-title"><i class="fa-solid fa-utensils"></i>Play Kitchen</div>
+                    <div class="toy-age">Age:3-7 years.Role-play</div>
+                    <div class="dETAIL">A mini kitchen with safe plastic food and utensils for pretend cooking.Encourages role-play and language.</div>
+                    <div class="more">
+                        <button class="Tnb" aria-expanded="false" onclick="toggleId('play4',this)">How to play</button>
+                        <div id="play4" class="HIDE">
+                            <ul class="play-list">
+                                <li>Make a pretend meal together_take turns being the chef and customer.</li>
+                                <li>Teach simple words:plate,spoon,cup,boil,mix.</li>
+                                <li>Practice safe play:never put small pieces in the mouth.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="../Images/lego.jpg" alt="Colorful Lego bricks" class="toy-img">
+                    <div class="toy-title"><i class="fa-solid fa-cubes"></i>Lego Bricks</div>
+                    <div class="toy-age">Age:4-7 years.Building toy</div>
+                    <div class="dETAIL">Small plastic bricks for building anything a child can imagine.Great for creativity and problem-solving.</div>
+                    <div class="more">
+                        <button class="Tnb" aria-expanded="false" onclick="toggleId('play5',this)">How to play</button>
+                        <div id="play5" class="HIDE">
+                            <ul class="play-list">
+                                <li>Build simple houses,cars,or animals.</li>
+                                <li>Ask the child to copy a simple model you make.</li>
+                                <li>Sort pieces by color or size before building.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="../Images/doll house.jpg" alt="Wooden doll house with furniture" class="toy-img">
+                    <div class="toy-title"><i class="fa-solid fa-house-chimney"></i>Doll House</div>
+                    <div class="toy-age">Age:3-6 years.Pretend play</div>
+                    <div class="dETAIL">A small wooden dollhouse with figures and furniture.Helps children act out real-life situations.</div>
+                    <div class="more">
+                        <button class="Tnb" aria-expanded="false" onclick="toggleId('play6',this)">How to play</button>
+                        <div id="play6" class="HIDE">
+                            <ul class="play-list">
+                                <li>Act out daily routines:eating,slepping and cleaning.</li>
+                                <li>Give dolls names and create short stories.</li>
+                                <li>Practice polite words:"please," "thank you," and "sorry".</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="../Images/rainbow.jpg" alt="Colorful rainbow abacus" class="toy-img">
+                    <div class="toy-title"><i class="fa-solid fa-circle-nodes"></i>Rainbow Abacus</div>
+                    <div class="toy-age">Age:4-6 years.Learning toy</div>
+                    <div class="dETAIL">A bright abacus with rainbow beads.Good for learning counting,colors,and patterns.</div>
+                    <div class="more">
+                        <button class="Tnb" aria-expanded="false" onclick="toggleId('play7',this)">How to play</button>
+                        <div id="play7" class="HIDE">
+                            <ul class="play-list">
+                                <li>Count beads from 1 to 10 together.</li>
+                                <li>Group beads by color to make patterns.</li>
+                                <li>Ask simple math:"If I slide 2 red beads and 1 blue,how many are there?"</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="../Images/soft ball.jpg" alt="Soft colorful balls" class="toy-img">
+                    <div class="toy-title"><i class="fa-solid fa-futbol"></i>Soft Ball Set</div>
+                    <div class="toy-age">Age:3-7 years.Active play</div>
+                    <div class="dETAIL">A set of soft balls in different sizes and colors.Safe for indoor and outdoor games.</div>
+                    <div class="more">
+                        <button class="Tnb" aria-expanded="false" onclick="toggleId('play8',this)">How to play</button>
+                        <div id="play8" class="HIDE">
+                            <ul class="play-list">
+                                <li>Play catch with gentle throws.</li>
+                                <li>Roll the ball and ask the children to stop it with hands or feet.</li>
+                                <li>Set up targets (like empty plastic bottles) and knock them down.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="../Images/Jump Rope.jpg" alt="Jump-rope" class="toy-img">
+                    <div class="toy-title"><i class="fa-solid fa-person-running"></i>Jump Rope</div>
+                    <div class="toy-age">Age:6-12 years.Outdoor play</div>
+                    <div class="dETAIL">Simple rope toy that children can jump over.Improves fitness and rhythm.</div>
+                    <div class="more">
+                        <button class="Tnb" aria-expanded="false" onclick="toggleId('play9',this)">How to play</button>
+                        <div id="play9" class="HIDE">
+                            <ul class="play-list">
+                                <li>Jump alone and how many times you can jump.</li>
+                                <li>Play double rope with friends.</li>
+                                <li>Do speed jump challenges.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <div class="want">
+            <p>Want more toys or printable activity sheets?Ask and we will add them!</p>
+        </div>
+    </div>
+    </div>
+   <!-- footer open -->
+    <section class="footercontain">
+      <div class="foot1">
+        <h2><img src="/image/omni logo.png" alt="">Omnitrix</h2>
+        <span>"The best gear for your little adventures."</span>
+        <span>Email: Omniverse10@gmail.com</span>
+      </div>
+      <div class="foot2">
+        <a href="/Footer/contact-us.html"><i class='bx bxs-contact'></i>Contact Us</a>
+        <a href="/Footer/Privacy Policy.html"><i class='bx bxs-mask'></i>Privacy Policy</a>
+        <a href="/Footer/feedback/feedback/fb.html"><i class='bx bx-paper-plane'></i>Feedback</a>
+        <a href="/Footer/Terms of service.html"><i class='bx bxs-package'></i>Terms of service</a>
+      </div>
+    </section>
+            <div class="switch-contain">
+    <button id="Switch" class="Switch">
+  <span class="material-icons light-icon"><i class='bx bxs-sun' ></i></span>
+  <span class="material-icons dark-icon"><i class='bx bxs-moon'></i></span>
+</button>
+</div>
+    <div class="copyright">© 2025 MyOmniverse</div>
+    <!-- footer close -->
+</body>
+    <script>
+const toggle = document.getElementById('Switch');
+const body = document.body;
+
+// Check local storage on page load and apply the theme
+if (localStorage.getItem('theme') === 'dark') {
+  body.classList.add('dark-mode');
+} else {
+  body.classList.remove('dark-mode');
+}
+
+// Add a click event listener to the button
+toggle.addEventListener('click', () => {
+     playSound();
+  // Toggle the dark-mode class on the body
+  body.classList.toggle('dark-mode');
+
+  // Update local storage based on the current state
+  if (body.classList.contains('dark-mode')) {
+    localStorage.setItem('theme', 'dark');
+  } else {
+    localStorage.setItem('theme', 'light');
+  }
+});
+
+          document.getElementById("pf-circle").style.display = "none";
+if (localStorage.getItem("sign_in") === "true") {
+    document.getElementById("sign-ntb").style.display = "none";
+    document.getElementById("pf-circle").style.display = "block";
+    document.getElementById("sign-btn").style.display = "none";
+}
+        function toggleId(id, button) {
+            const el = document.getElementById(id);
+            const expanded = button.getAttribute('aria-expanded') === 'true';
+            playSound();
+            if (expanded) {
+                el.classList.add('HIDE');
+                button.setAttribute('aria-expanded', 'false');
+                button.textContent = 'How to play';
+            } else {
+                el.classList.remove('HIDE');
+                button.setAttribute('aria-expanded', 'true');
+                button.textContent = 'Hide';
+            }
+        }
+
+        function toggleNav(Tnb) {
+            const nav = document.getElementById('site-nav');
+            const expanded = btn.getAttribute('aria-expanded') === 'true';
+            btn.setAttribute('aria-expanded', String(!expanded));
+            nav.classList.toggle('open');
+        }
+
+          const drop = document.querySelector(".dropdown");
+    const dropcon = document.querySelector(".dropdown-content");
+    dropcon.style.display = "none";
+    drop.addEventListener("click", () => {
+      if (dropcon.style.display == "none") {
+        dropcon.style.display = "block";
+      } else {
+        dropcon.style.display = "none";
+      }
+    });
+
+    function playSound() {
+    // Create a new Audio object with the path to your sound file
+    const audio = new Audio('/audio/Click Sound Effect_49.mp3'); 
+    audio.play();
+}
+
+// Get all the <a> tags on the page
+const allLinks = document.querySelectorAll('a');
+
+// Loop through each <a> tag and add a click event listener
+allLinks.forEach(link => {
+    link.addEventListener('click', (event) => {
+        // Prevent the default link behavior (page navigation) for a moment
+        // to ensure the sound plays before the page changes
+        const href = link.getAttribute('href');
+        if (href && href !== '#' && href !== '') {
+            event.preventDefault();
+            playSound();
+            setTimeout(() => {
+                window.location.href = href;
+            }, 300); // 300ms delay to allow the sound to start
+        } else {
+            playSound();
+        }
+    });
+});
+    </script>
+</html>

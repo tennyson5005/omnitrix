@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr.Jekyll and Mr.Mouse</title>
+       <link rel="stylesheet" href="/omni-style.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
+    />
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+</head>
+<body>
+       <!-- navbar open -->
+    <header>
+      <div class="logo">
+        <img src="/image/omni logo.png" alt=""><a href="">Omnitrix</a>
+      </div>
+      <div class="dropdown" style="float: right">
+        <button class="dropbtn"><i class='bx bxs-food-menu'></i></button>
+        <div class="dropdown-content">
+          <a  class="list " href="/omnitrix_sample.html"><i class='bx bxs-home'></i>Home</a>
+          <a  class="list" href="/collection.html"><i class='bx bx-cool'></i>Collection</a>
+          <a  class="list at" href="/movie.html"><i class='bx bxs-camera-movie'></i>Cartoon</a>
+          <a  class="list" href="/library.html"><i class='bx bxs-book-reader'></i>Library</a>
+          <a  class="list" href="/School.html"><i class='bx bxs-school'></i>School</a>
+          <a href="/sign-in.html" id="sign-ntb"><i class='bx bxs-cake'></i>Sign in</a>
+        </div>
+      </div>
+      <ul class="navli">
+        <li class="list " ><a href="/omnitrix_sample.html"><i class='bx bxs-home'></i>Home</a></li>
+        <li class="list" ><a href="/collection.html"><i class='bx bx-cool'></i>Collection</a></li>
+        <li class="list act" ><a href="/movie.html"><i class='bx bxs-camera-movie'></i>Cartoon</a></li>
+        <li class="list" ><a href="/library.html"><i class='bx bxs-book-reader'></i>Library</a></li>
+        <li class="list" ><a href="/School.html"><i class='bx bxs-school'></i>School</a></li>
+      </ul>
+      <a href="/sign-in.html" class="btn" id="sign-btn"><i class='bx bxs-cake'></i>Sign in</a>
+      <div class="PROFILE" id="pf-circle"><i class='bx bx-user-circle'></i></div>
+    </header>
+    <!-- nabbar close -->
+     <div class="MOVIE_WATCH">
+ <div class="MOVIE-contain">
+        <div class="MOVIE-title">
+            <h1>Dr.Jekyll and Mr.Mouse</h1>
+        </div>
+        <main class="CONTENT">
+            <div class="VIDEO-CONTAIN">
+                <video controls>
+                    <source src="/To watch Tom and Jerry/Tom and Jerry Videos/Dr.Jekyll and Mr.Mouse.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="DETAILS">
+                <div class="DETAILS-item">
+                    <h3><i class='bx bxs-movie'></i>Directed by:</h3>
+                    <p>William Hanna <br>and <br> Joseph Barbera</p>
+                </div>
+                <div class="DETAILS-item">
+                    <h3><i class='bx bxs-palette'></i>Animation:</h3>
+                    <ul>
+                        <li>ED Barge</li>
+                        <li>Michael Lah</li>
+                        <li>Kenneth Muse</li>
+                        <li>Ai Grandmain</li>
+                    </ul>
+                </div>
+                <div class="DETAILS-item">
+                    <h3><i class='bx bxs-music' ></i>Music:</h3>
+                    <p>Scott Bradley</p>
+                </div>
+                <div class="DETAILS-item">
+                    <h3><i class='bx bxs-business'></i>Produced by:</h3>
+                    <p>FRED QUIMBY</p>
+                </div>
+            </div>
+        </main>
+    </div>
+</div>
+   <!-- footer open -->
+    <section class="footercontain">
+      <div class="foot1">
+        <h2><img src="/image/omni logo.png" alt="">Omnitrix</h2>
+        <span>"The best gear for your little adventures."</span>
+        <span>Email: Omniverse10@gmail.com</span>
+      </div>
+      <div class="foot2">
+        <a href="/Footer/contact-us.html"><i class='bx bxs-contact'></i>Contact Us</a>
+        <a href="/Footer/Privacy Policy.html"><i class='bx bxs-mask'></i>Privacy Policy</a>
+        <a href="/Footer/feedback/feedback/fb.html"><i class='bx bx-paper-plane'></i>Feedback</a>
+        <a href="/Footer/Terms of service.html"><i class='bx bxs-package'></i>Terms of service</a>
+      </div>
+    </section>
+        <div class="switch-contain">
+    <button id="Switch" class="Switch">
+  <span class="material-icons light-icon"><i class='bx bxs-sun' ></i></span>
+  <span class="material-icons dark-icon"><i class='bx bxs-moon'></i></span>
+</button>
+</div>
+    <div class="copyright">© 2025 MyOmniverse</div>
+    <!-- footer close -->
+</body>
+<script>
+const toggle = document.getElementById('Switch');
+const body = document.body;
+
+// Check local storage on page load and apply the theme
+if (localStorage.getItem('theme') === 'dark') {
+  body.classList.add('dark-mode');
+} else {
+  body.classList.remove('dark-mode');
+}
+
+// Add a click event listener to the button
+toggle.addEventListener('click', () => {
+   playSound();
+  // Toggle the dark-mode class on the body
+  body.classList.toggle('dark-mode');
+
+  // Update local storage based on the current state
+  if (body.classList.contains('dark-mode')) {
+    localStorage.setItem('theme', 'dark');
+  } else {
+    localStorage.setItem('theme', 'light');
+  }
+});
+
+        document.getElementById("pf-circle").style.display = "none";
+if (localStorage.getItem("sign_in") === "true") {
+    document.getElementById("sign-ntb").style.display = "none";
+    document.getElementById("pf-circle").style.display = "block";
+    document.getElementById("sign-btn").style.display = "none";
+}
+const drop = document.querySelector(".dropdown");
+    const dropcon = document.querySelector(".dropdown-content");
+    dropcon.style.display = "none";
+    drop.addEventListener("click", () => {
+      if (dropcon.style.display == "none") {
+        dropcon.style.display = "block";
+      } else {
+        dropcon.style.display = "none";
+      }
+    });
+
+    function playSound() {
+    // Create a new Audio object with the path to your sound file
+    const audio = new Audio('/audio/Click Sound Effect_49.mp3'); 
+    audio.play();
+}
+
+// Get all the <a> tags on the page
+const allLinks = document.querySelectorAll('a');
+
+// Loop through each <a> tag and add a click event listener
+allLinks.forEach(link => {
+    link.addEventListener('click', (event) => {
+        // Prevent the default link behavior (page navigation) for a moment
+        // to ensure the sound plays before the page changes
+        const href = link.getAttribute('href');
+        if (href && href !== '#' && href !== '') {
+            event.preventDefault();
+            playSound();
+            setTimeout(() => {
+                window.location.href = href;
+            }, 300); // 300ms delay to allow the sound to start
+        } else {
+            playSound();
+        }
+    });
+});
+</script>
+</html>

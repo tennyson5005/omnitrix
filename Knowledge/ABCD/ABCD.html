@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ABCD</title>
+    <link rel="stylesheet" href="/omni-style.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
+    />
+             <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+    
+  </head>
+  <body>
+   <!-- navbar open -->
+    <header>
+      <div class="logo">
+        <img src="/image/omni logo.png" alt=""><a href="">Omnitrix</a>
+      </div>
+      <div class="dropdown" style="float: right">
+        <button class="dropbtn"><i class='bx bxs-food-menu'></i></button>
+        <div class="dropdown-content">
+          <a  class="list " href="/omnitrix_sample.html"><i class='bx bxs-home'></i>Home</a>
+          <a  class="list" href="/collection.html"><i class='bx bx-cool'></i>Collection</a>
+           <a  class="list" href="/movie.html"><i class='bx bxs-camera-movie'></i>Cartoon</a>
+          <a  class="list at" href="/library.html"><i class='bx bxs-book-reader'></i>Library</a>
+          <a  class="list" href="/School.html"><i class='bx bxs-school'></i>School</a>
+          <a href="/sign-in.html" id="sign-ntb"><i class='bx bxs-cake'></i>Sign in</a>
+        </div>
+      </div>
+      <ul class="navli">
+        <li class="list " ><a href="/omnitrix_sample.html"><i class='bx bxs-home'></i>Home</a></li>
+        <li class="list" ><a href="/collection.html"><i class='bx bx-cool'></i>Collection</a></li>
+        <li class="list" ><a href="/movie.html"><i class='bx bxs-camera-movie'></i>Cartoon</a></li>
+        <li class="list act" ><a href="/library.html"><i class='bx bxs-book-reader'></i>Library</a></li>
+        <li class="list" ><a href="/School.html"><i class='bx bxs-school'></i>School</a></li>
+      </ul>
+      <a href="/sign-in.html" class="btn" id="sign-btn"><i class='bx bxs-cake'></i>Sign in</a>
+      <div class="PROFILE" id="pf-circle"><i class='bx bx-user-circle'></i></div>
+    </header>
+    <!-- nabbar close -->
+        <div class="tEXT_cONTAIN">
+        <h1><i class='bx bx-sort-a-z'></i>ABC Explorer</h1>
+        <h3>Click each letter! <br> <i class='bx bxs-hand-down'></i></h3>
+        </div>
+        <!--letter-->
+        <div class="letter-grid" id="letterGrid"></div>
+        <!--image-->
+        <div class="display-area" id="displayArea">
+           <img id="letterImage" class="letterImage">
+           <h2 id="wordText"></h2>
+        </div>
+
+        <!-- Video-->
+         <div class="vIDEO">
+            <div class="song">
+                 <video  width="100%" src="../ABCD/ABCD-Image/abcde-song.mp4" controls ></video>
+            </div>
+         </div>
+            <!-- footer open -->
+    <section class="footercontain">
+      <div class="foot1">
+        <h2><img src="/image/omni logo.png" alt="">Omnitrix</h2>
+        <span>"The best gear for your little adventures."</span>
+        <span>Email: Omniverse10@gmail.com</span>
+      </div>
+      <div class="foot2">
+        <a href="/Footer/contact-us.html"><i class='bx bxs-contact'></i>Contact Us</a>
+        <a href="/Footer/Privacy Policy.html"><i class='bx bxs-mask'></i>Privacy Policy</a>
+        <a href="/Footer/feedback/feedback/fb.html"><i class='bx bx-paper-plane'></i>Feedback</a>
+        <a href="/Footer/Terms of service.html"><i class='bx bxs-package'></i>Terms of service</a>
+      </div>
+    </section>
+        <div class="switch-contain">
+    <button id="Switch" class="Switch">
+  <span class="material-icons light-icon"><i class='bx bxs-sun' ></i></span>
+  <span class="material-icons dark-icon"><i class='bx bxs-moon'></i></span>
+</button>
+</div>
+    <div class="copyright">© 2025 MyOmniverse</div>
+    <!-- footer close -->
+    </body>
+     <script>
+const toggle = document.getElementById('Switch');
+const body = document.body;
+
+// Check local storage on page load and apply the theme
+if (localStorage.getItem('theme') === 'dark') {
+  body.classList.add('dark-mode');
+} else {
+  body.classList.remove('dark-mode');
+}
+
+// Add a click event listener to the button
+toggle.addEventListener('click', () => {
+   playSound();
+  // Toggle the dark-mode class on the body
+  body.classList.toggle('dark-mode');
+
+  // Update local storage based on the current state
+  if (body.classList.contains('dark-mode')) {
+    localStorage.setItem('theme', 'dark');
+  } else {
+    localStorage.setItem('theme', 'light');
+  }
+});
+
+          document.getElementById("pf-circle").style.display = "none";
+if (localStorage.getItem("sign_in") === "true") {
+    document.getElementById("sign-ntb").style.display = "none";
+    document.getElementById("pf-circle").style.display = "block";
+    document.getElementById("sign-btn").style.display = "none";
+}
+  const drop = document.querySelector(".dropdown");
+    const dropcon = document.querySelector(".dropdown-content");
+    dropcon.style.display = "none";
+    drop.addEventListener("click", () => {
+      if (dropcon.style.display == "none") {
+        dropcon.style.display = "block";
+      } else {
+        dropcon.style.display = "none";
+      }
+    });
+
+            const letters={
+    A:{image:'../ABCD//ABCD-Image/apple.jpg',word:'Apple'},
+    B:{image:'../ABCD/ABCD-Image/banana.jpg',word:'Banana'},
+    C:{image:'../ABCD/ABCD-Image/chocolate.jpg',word:'Chocolate'},
+    D:{image:'../ABCD/ABCD-Image/dragon.jpg',word:'Dragon Fruit'},
+    E:{image:'../ABCD/ABCD-Image/elephant.jpg',word:'Elephant'},
+    F:{image:'../ABCD/ABCD-Image/fish.png',word:'Fish'},
+    G:{image:'../ABCD/ABCD-Image/grapes.png',word:'Grapes'},
+    H:{image:'../ABCD/ABCD-Image/horse.png',word:'Horse'},
+    I:{image:'../ABCD/ABCD-Image/ice-cream.png',word:'Ice-cream'},
+    J:{image:'../ABCD/ABCD-Image/jelly.png',word:'Jelly'},
+    K:{image:'../ABCD/ABCD-Image/key.png',word:'Key'},
+    L:{image:'../ABCD/ABCD-Image/lion.png',word:'Lion'},
+    M:{image:'../ABCD/ABCD-Image/mango.png',word:'Mango'},
+    N:{image:'../ABCD/ABCD-Image/noodles.png',word:'Noodles'},
+    O:{image:'../ABCD/ABCD-Image/onion.png',word:'Onion'},
+    P:{image:'../ABCD/ABCD-Image/potato.jpg',word:'Potato'},
+    Q:{image:'../ABCD/ABCD-Image/queen.png',word:'Queen'},
+    R:{image:'../ABCD/ABCD-Image/rabbit.png',word:'Rabbit'},
+    S:{image:'../ABCD/ABCD-Image/sunflower.jpg',word:'Sunflower'},
+    T:{image:'../ABCD/ABCD-Image/toy.jpg',word:'Toy'},
+    U:{image:'../ABCD/ABCD-Image/umbrella.png',word:'Umbrella'},
+    V:{image:'../ABCD/ABCD-Image/violin.jpg',word:'Violin'},
+    W:{image:'../ABCD/ABCD-Image/watermelon.jpg',word:'Watermelon'},
+    X:{image:'../ABCD/ABCD-Image/xylophone.jpg',word:'Xylophone'},
+    Y:{image:'../ABCD/ABCD-Image/yo.jpg',word:'Yo-Yo'},
+    Z:{image:'../ABCD/ABCD-Image/zibra.jpg',word:'Zebra'},
+};
+const letterGrid=document.getElementById("letterGrid");
+const displayArea=document.getElementById("displayArea");
+const letterImage=document.getElementById("letterImage");
+const wordText=document.getElementById("wordText");
+
+for(let letter in letters){
+    let btn=document.createElement("button");
+    btn.innerText=letter;
+    btn.onclick=() => {
+        playSound();
+        letterImage.src=letters[letter].image;
+        wordText.innerText=letters[letter].word;
+    };
+    letterGrid.appendChild(btn);
+}
+
+         // Function to play the sound
+function playSound() {
+    // Create a new Audio object with the path to your sound file
+    const audio = new Audio('/audio/Click Sound Effect_49.mp3'); 
+    audio.play();
+}
+
+// Get all the <a> tags on the page
+const allLinks = document.querySelectorAll('a');
+
+// Loop through each <a> tag and add a click event listener
+allLinks.forEach(link => {
+    link.addEventListener('click', (event) => {
+        // Prevent the default link behavior (page navigation) for a moment
+        // to ensure the sound plays before the page changes
+        const href = link.getAttribute('href');
+        if (href && href !== '#' && href !== '') {
+            event.preventDefault();
+            playSound();
+            setTimeout(() => {
+                window.location.href = href;
+            }, 300); // 300ms delay to allow the sound to start
+        } else {
+            playSound();
+        }
+    });
+});
+        </script>
+</html>

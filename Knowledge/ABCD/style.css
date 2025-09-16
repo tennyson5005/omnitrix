@@ -1,0 +1,43 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    background-color: #c2c7c6;
+    height: auto;
+}
+.tEXT_cONTAIN h1,h3{
+    color: blueviolet;
+}
+/*letter*/
+.letter-grid{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+.letter-grid button{
+    font-size: 24px;
+    margin: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+/*image*/
+.display-area{
+    margin-top: 30px;
+}
+.letterImage{
+    width: 150px;
+    height: 150px;
+}
+/* video */
+.vIDEO{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+}
+.song{
+    margin: 10px 10px 10px 10px;
+    width: 60%;
+}
+

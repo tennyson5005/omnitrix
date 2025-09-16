@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <style>body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+h2 {
+    color: #333;
+}
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #007BFF;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.message {
+    margin-top: 10px;
+    font-weight: bold;
+    color: red;
+}
+
+.message.success {
+    color: green;
+}
+
+a {
+    display: block;
+    margin-top: 15px;
+    color: #007BFF;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}</style>
+</head>
+<body>
+    <div class="container">
+        <h2>Sign Up</h2>
+        <form id="signup-form">
+            <input type="text" id="signup-username" placeholder="Username" required>
+            <input type="password" id="signup-password" placeholder="Password" required>
+            <button type="submit">Create Account</button>
+            <p id="message" class="message"></p>
+        </form>
+        <a href="signin.html">Already have an account? Sign In</a>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+    const urlPath = window.location.pathname;
+
+    // --- Sign-up Logic ---
+    if (urlPath.includes('signup.html')) {
+        const signupForm = document.getElementById('signup-form');
+        const message = document.getElementById('message');
+
+        signupForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const username = e.target.elements['signup-username'].value;
+            const password = e.target.elements['signup-password'].value;
+
+            if (localStorage.getItem(username)) {
+                message.textContent = 'Username already exists.';
+                message.classList.remove('success');
+            } else {
+                const user = { username, password };
+                localStorage.setItem(username, JSON.stringify(user));
+                message.textContent = 'Account created successfully! Redirecting...';
+                message.classList.add('success');
+                setTimeout(() => {
+                    window.location.href = 'signin.html';
+                }, 1500); // Redirect after 1.5 seconds
+            }
+        });
+    }
+
+    // --- Sign-in Logic ---
+    else if (urlPath.includes('sign-in.html')) {
+        const signinForm = document.getElementById('signin-form');
+        const message = document.getElementById('message');
+
+        signinForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const username = e.target.elements['signin-username'].value;
+            const password = e.target.elements['signin-password'].value;
+            const storedUser = localStorage.getItem(username);
+
+            if (storedUser) {
+                const user = JSON.parse(storedUser);
+                if (user.password === password) {
+                    localStorage.setItem('loggedInUser', username);
+                    localStorage.setItem("sign_in",true);
+                    window.location.href = 'dashboard.html';
+                } else {
+                    message.textContent = 'Invalid password.';
+                }
+            } else {
+                message.textContent = 'Username not found.';
+            }
+        });
+    }
+
+    // --- Dashboard Logic ---
+    else if (urlPath.includes('dashboard.html')) {
+        const loggedInUser = localStorage.getItem('loggedInUser');
+        const welcomeUsername = document.getElementById('welcome-username');
+        const logoutBtn = document.getElementById('logout-btn');
+
+        if (!loggedInUser) {
+            // If not logged in, redirect to sign-in page
+            window.location.href = 'sign-in.html';
+        } else {
+            welcomeUsername.textContent = loggedInUser;
+        }
+
+        logoutBtn.addEventListener('click', () => {
+            localStorage.removeItem("sign_in",true);
+            localStorage.removeItem('loggedInUser');
+            window.location.href = 'sign-in.html';
+        });
+    }
+});
+    </script>
+</body>
+</html>

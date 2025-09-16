@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terms of Service</title>
+    <link rel="stylesheet" href="/omni-style.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
+    />
+         <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+  </head>
+  <body>
+      <!-- navbar open -->
+    <header>
+      <div class="logo">
+        <img src="/image/omni logo.png" alt=""><a href="">Omnitrix</a>
+      </div>
+      <div class="dropdown" style="float: right">
+        <button class="dropbtn"><i class='bx bxs-food-menu'></i></button>
+        <div class="dropdown-content">
+          <a  class="list " href="/omnitrix_sample.html"><i class='bx bxs-home'></i>Home</a>
+          <a  class="list" href="/collection.html"><i class='bx bx-cool'></i>Collection</a>
+          <a  class="list" href="/movie.html"><i class='bx bxs-camera-movie'></i>Cartoon</a>
+          <a  class="list" href="/library.html"><i class='bx bxs-book-reader'></i>Library</a>
+          <a  class="list" href="/School.html"><i class='bx bxs-school'></i>School</a>
+          <a href="/sign-in.html" id="sign-ntb"><i class='bx bxs-cake'></i>Sign in</a>
+        </div>
+      </div>
+      <ul class="navli">
+        <li class="list " ><a href="/omnitrix_sample.html"><i class='bx bxs-home'></i>Home</a></li>
+        <li class="list" ><a href="/collection.html"><i class='bx bx-cool'></i>Collection</a></li>
+        <li class="list" ><a href="/movie.html"><i class='bx bxs-camera-movie'></i>Cartoon</a></li>
+        <li class="list" ><a href="/library.html"><i class='bx bxs-book-reader'></i>Library</a></li>    
+        <li class="list" ><a href="/School.html"><i class='bx bxs-school'></i>School</a></li>
+      </ul>
+      <a href="/sign-in.html" class="btn" id="sign-btn"><i class='bx bxs-cake'></i>Sign in</a>
+      <div class="PROFILE" id="pf-circle"><i class='bx bx-user-circle'></i></div>
+    </header>
+    <!-- nabbar close -->
+     <div class="terms-head">
+    <h1>Terms Of Service - Omnitrix:The Childhood Partner</h1>
+    </div>
+    <div class="terms-body">
+    <h2>Effective Date: 15-9-2025</h2>
+    <p>Welcome to Our Website! By using our website , you agree to follow these Terms of Service.Please read them carefully.</p>
+
+    <h2>Acceptance of Terms</h2>
+    <p>By accessing or using Childhood Partner,you confirm that you have read,understood , and agreed to these Terms of Service.If you do not agree,please stop using the site.</p>
+
+    <h2>Purpose of the Website</h2>
+    <ul>
+        <li>To be a starting point , a link for parents to connect with us, as we strive to be a guiding companion for their child's early years.</li>
+        <li>To be an engaging platform that combines fun and learning for children.</li>
+        <li>To provide children with entertainment , learning resources , and interactive activities while also giving young users a safe and engaging online environment.</li>
+        <li>To provide interactive content such as games , stories , cartoons , and creative activities to make learning enjoyable.</li>
+        <li>Just as the Omnitrix sends DNA to its respective forms , we also serve as a dedicated partner for children - helping them gain knowledge , wisdom , and positive values in life.</li>
+    </ul>
+
+    <h2>User Responsibilities </h2>
+    <p>When using "Omnitrix : The Childhood Partner" website , you agree:</p>
+    <ul>
+        <li>Not to post harmful , offensive , or illegal content.</li>
+        <li>Not to misuse the website for fraudulent purposes.</li>
+        <li>To respect the privacy and safety of other users.</li>
+        <li>All materials on website (including text , images , graphics , and designs) are owned by or licensed to us. You may not copy , distribute , or use our content without permission.</li>
+    </ul>
+
+    <h2>Privacy & Data</h2>
+    <p>We respect your privacy.Any personal information collected will be handled according to our <a href="Privacy Policy.html" >Privacy Policy </a>. Parents/guardians must provide consent before children share personal data.</p>
+    <p>We may update these Terms of Service at any time. Updates will be posted here with a new effective date. Continued use of the website means you accept the new terms.</p>
+
+    <h2> Contact Us</h2>
+    <p>If you have any questions about these "Terms of Service" , please contact us at:<br>
+    <h4>Email : Omnitrix123@gmail.com<br>Phone : 09-457371862<br>Address : YCC School , Pyin Oo Lwin</h4></p>
+    </div></h2>
+    </div>
+</body>
+<script>
+
+
+    document.getElementById("pf-circle").style.display = "none";
+if (localStorage.getItem("sign_in") === "true") {
+    document.getElementById("sign-ntb").style.display = "none";
+    document.getElementById("pf-circle").style.display = "block";
+    document.getElementById("sign-btn").style.display = "none";
+}
+const toggle = document.getElementById('Switch');
+const body = document.body;
+
+// Check local storage on page load and apply the theme
+if (localStorage.getItem('theme') === 'dark') {
+  body.classList.add('dark-mode');
+} else {
+  body.classList.remove('dark-mode');
+}
+
+
+
+      const drop = document.querySelector(".dropdown");
+    const dropcon = document.querySelector(".dropdown-content");
+    dropcon.style.display = "none";
+    drop.addEventListener("click", () => {
+      if (dropcon.style.display == "none") {
+        dropcon.style.display = "block";
+      } else {
+        dropcon.style.display = "none";
+      }
+    });
+
+    function playSound() {
+    // Create a new Audio object with the path to your sound file
+    const audio = new Audio('/audio/Click Sound Effect_49.mp3'); 
+    audio.play();
+}
+
+// Get all the <a> tags on the page
+const allLinks = document.querySelectorAll('a');
+
+// Loop through each <a> tag and add a click event listener
+allLinks.forEach(link => {
+    link.addEventListener('click', (event) => {
+        // Prevent the default link behavior (page navigation) for a moment
+        // to ensure the sound plays before the page changes
+        const href = link.getAttribute('href');
+        if (href && href !== '#' && href !== '') {
+            event.preventDefault();
+            playSound();
+            setTimeout(() => {
+                window.location.href = href;
+            }, 300); // 300ms delay to allow the sound to start
+        } else {
+            playSound();
+        }
+    });
+});
+</script>
+</html>

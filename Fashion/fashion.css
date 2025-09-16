@@ -1,0 +1,64 @@
+body{
+    background-color: rgb(200, 191, 200);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.Fashion-Title , .girl-fashion-title , .boy-fashion-title{
+    text-align: center;
+    margin: 5px 5px;
+}
+.FashionImage{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    align-items: center;
+}
+.FashionImage a{
+    width: 40%;
+    margin: 5px 10px;
+}
+
+.fashion-word{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+.girl-fashion-word {
+    width: 45%;
+}
+
+
+
+
+/*Girl Fashion Images*/
+/*Boy Fashion Images*/
+
+ .Boy-fashion , .Girl-fashion{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+            
+}
+.Boy-fashion > div , .Girl-fashion > div {
+    width: 20%;
+    margin: 10px 15px;
+            
+}
+.Image-Boy , .Image-Girl{
+    border: 1px solid #000;
+    border-radius: 5px;
+    box-shadow: 5px 5px 5px 5px #323237;
+           
+}
+.Image-Boy:hover , .Image-Girl:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: 0.3s;
+            
+}
+.boy-word , .girl-word {
+    font-size: 10px;
+    font-family: cursive;
+}
+

@@ -1,0 +1,268 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #f6f6f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.ModaL-OverlaY {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(17, 24, 39, 0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    z-index: 100;
+    visibility: hidden;
+    opacity: 0;
+    transition: visibility 0s, opacity 0.3s ease-in-out;
+}
+
+.ModaL-OverlaY.ShoW-ModaL {
+    visibility: visible;
+    opacity: 1;
+}
+
+.ModaL-ContaineR {
+    background-color: #91bfe5;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    max-width: 28rem;
+    width: 100%;
+    transform: scale(1);
+    transition: transform 0.3s, opacity 0.3s;
+}
+
+.ModaL-HeadeR {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.ModaL-TitlE {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #181b3f;
+}
+
+.ClosE-ButtoN {
+    color: #0077ff;
+    transition-property: color;
+    transition-duration: 200ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    top: 4px;
+    right: 4px;
+
+}
+
+.ClosE-ButtoN svg {
+    height: 2rem;
+    width: 2rem;
+}
+
+.ClosE-ButtoN:hover {
+    color: #181b3f;
+}
+
+.RatinG-SectioN {
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.RatinG-PrompT {
+    font-size: 1.4rem;
+    color: #181b3f;
+    margin-bottom: 0.5rem;
+}
+
+.StaR-ContaineR {
+    display: flex;
+    justify-content: center;
+    font-size: 2.25rem;
+    gap: 0.5rem;
+    cursor: pointer;
+    margin-bottom: 0.5rem;
+}
+
+.StaR {
+    width: 2.5rem;
+    height: 2.5rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23d1d5db'%3E%3Cpath d='M12 .587l3.668 7.425L24 9.425l-6 5.861 1.416 8.35L12 18.897l-7.416 4.743L6 15.286 0 9.425l8.332-1.413L12 .587z'/%3E%3C/svg%3E");
+    background-size: cover;
+    background-repeat: no-repeat;
+    transition: background-image 0.2s;
+}
+
+.StaR.selected {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23facc15'%3E%3Cpath d='M12 .587l3.668 7.425L24 9.425l-6 5.861 1.416 8.35L12 18.897l-7.416 4.743L6 15.286 0 9.425l8.332-1.413L12 .587z'/%3E%3C/svg%3E");
+}
+
+.EmojI-DisplaY {
+    font-size: 3rem;
+}
+
+.ForM-GrouP {
+    margin-bottom: 1.5rem;
+}
+
+.ForM-LabeL {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #181b3f;
+    margin-bottom: 0.5rem;
+}
+
+.FeedbacK-TextareA {
+    width: 95%;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    border: 2px solid #181b3f;
+    transition-property: border-color, box-shadow;
+    transition-duration: 200ms;
+    resize: none;
+    font-size: 1rem;
+}
+
+.FeedbacK-TextareA:focus {
+    outline: none;
+    border-color: #0077ff;
+    box-shadow: 0 0 0 3px #0077ff;
+}
+
+.SubmiT-ButtoN {
+    width: 100%;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    background-color: #0077ff;
+    color: #91bfe5;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    transition-property: background-color;
+    transition-duration: 200ms;
+    border: none;
+    cursor: pointer;
+}
+
+.SubmiT-ButtoN:hover {
+    background-color: #181b3f;
+}
+
+.SuccesS-ModaL, .ModaL-ContaineR {
+    text-align: center;
+}
+
+.SuccesS-TitlE {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #181b3f;
+    margin-bottom: 0.5rem;
+}
+
+.SuccesS-MessagE {
+    font-size: 1.125rem;
+    color: #181b3f;
+}
+
+.SuccesS-IcoN { 
+    width: 250px; 
+    height: 250px;
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+    .ModaL-ContaineR {
+        width: 90%;
+        max-width: 90%;
+        padding: 1rem;
+    }
+
+    .ModaL-TitlE {
+        font-size: 1.25rem;
+    }
+
+    .RatinG-PrompT {
+        font-size: 1.1rem;
+    }
+
+    .ForM-LabeL {
+        font-size: 0.9rem;
+    }
+
+    .StaR-ContaineR {
+        gap: 0.2rem;
+        font-size: 2rem;
+    }
+
+    .StaR {
+        width: 1.8rem;
+        height: 1.8rem;
+    }
+
+    .EmojI-DisplaY img {
+        width: 70px !important;
+        height: 70px !important;
+    }
+
+    .SuccesS-IcoN {
+        width: 70px;
+        height: 70px;
+    }
+}
+
+/* Small devices (portrait tablets and large phones, 601px to 768px) */
+@media only screen and (min-width: 601px) and (max-width: 768px) {
+    .ModaL-ContaineR {
+        width: 80%;
+        max-width: 25rem;
+    }
+
+    .ModaL-TitlE {
+        font-size: 1.4rem;
+    }
+
+    .RatinG-PrompT {
+        font-size: 1.2rem;
+    }
+
+    .StaR-ContaineR {
+        gap: 0.4rem;
+    }
+
+    .StaR {
+        width: 2.2rem;
+        height: 2.2rem;
+    }
+
+    .EmojI-DisplaY img {
+        width: 90px !important;
+        height: 90px !important;
+    }
+
+    .SuccesS-IcoN {
+        width: 90px;
+        height: 90px;
+    }
+}
+
+/* Medium devices (landscape tablets, 769px to 992px) */
+@media only screen and (min-width: 769px) and (max-width: 992px) {
+    .ModaL-ContaineR {
+        width: 70%;
+        max-width: 26rem;
+    }
+}
+
+/* Large devices (laptops/desktops, 993px and up) */
+/* No specific changes needed, as the default styles already handle this. */
